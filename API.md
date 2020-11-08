@@ -3,7 +3,7 @@
 ## Items
 ```json
 {
-    "id": "36543547",
+    "id": 36543547,
     "name": "TestItem",
     "description": "TestItem please ignore",
     "image": "http://IP/PATH/img.png",
@@ -18,7 +18,7 @@
     ],
 
     "properties_internal": [
-        {"id": 3, "name": "cost", "value": 32}
+        {"id": 3, "name": "price", "value": 32}
         {"id": 4, "name": "EAN13", "value": 1568745165976},
     ],
 
